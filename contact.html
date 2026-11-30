@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio ธิดารัตน์ ใจดี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { 50:'#eef3fa',100:'#d9e4f2',600:'#2a4f80',700:'#1e3a5f',800:'#14294a',900:'#0b1c36' }, gold: { 400:'#e5b73b',500:'#d4a017' } },
+      fontFamily: { sans: ['Prompt','sans-serif'] } } } }
+    window.addEventListener('error', function(e){
+      if (e.target && e.target.tagName === 'IMG' && !e.target.dataset.fb) {
+        e.target.dataset.fb = '1';
+        e.target.src = 'https://placehold.co/800x600/1e3a5f/ffffff?text=Image';
+      }
+    }, true);
+  </script>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur shadow">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-white font-semibold text-lg">Thidarat<span class="text-gold-400">.</span>Portfolio</a>
+      <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เปิดเมนู">☰</button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-navy-900 md:bg-transparent p-4 md:p-0 gap-4 md:gap-7 text-sm">
+        <li><a href="index.html" class="text-slate-200 hover:text-gold-400 pb-1">หน้าแรก</a></li>
+        <li><a href="about.html" class="text-slate-200 hover:text-gold-400 pb-1">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-slate-200 hover:text-gold-400 pb-1">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-slate-200 hover:text-gold-400 pb-1">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" aria-current="page" class="text-gold-400 font-semibold border-b-2 border-gold-400 pb-1">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="bg-navy-800 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ติดต่อฉัน</h1>
+    <p class="text-slate-300 mt-2">ยินดีตอบทุกคำถามจากคณะกรรมการและผู้สนใจ</p>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10">
+
+    <!-- ===== ช่องทางติดต่อ ===== -->
+    <section>
+      <h2 class="text-2xl font-bold text-navy-800">ช่องทางการติดต่อ</h2>
+      <div class="w-16 h-1 bg-gold-500 mt-2 mb-6 rounded"></div>
+      <ul class="space-y-4">
+        <li class="flex items-center gap-4 bg-white rounded-2xl shadow p-4"><span class="text-2xl">✉️</span><div><p class="text-xs text-slate-500">อีเมล</p><p class="font-medium">thidarat.jaidee@example.com</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-2xl shadow p-4"><span class="text-2xl">📞</span><div><p class="text-xs text-slate-500">โทรศัพท์</p><p class="font-medium">081-234-5678</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-2xl shadow p-4"><span class="text-2xl">💬</span><div><p class="text-xs text-slate-500">Line ID</p><p class="font-medium">@namsai.thida</p></div></li>
+        <li class="flex items-center gap-4 bg-white rounded-2xl shadow p-4"><span class="text-2xl">📷</span><div><p class="text-xs text-slate-500">Instagram</p><p class="font-medium">@namsai.codes</p></div></li>
+      </ul>
+
+      <div class="mt-8 bg-white rounded-2xl shadow p-5 flex items-center gap-5">
+        <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qrcode.png (รูปตัวอย่างนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash เพราะ Unsplash ไม่มีรูป QR ที่สแกนได้จริง) -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~namsai.thida" alt="QR Code Line" class="w-32 h-32 object-cover aspect-square rounded-lg border border-slate-200">
+        <div>
+          <p class="font-semibold text-navy-800">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+          <p class="text-sm text-slate-500 mt-1">หรือค้นหาด้วย Line ID ด้านบน</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ฟอร์มส่งข้อความ ===== -->
+    <section>
+      <h2 class="text-2xl font-bold text-navy-800">ส่งข้อความถึงฉัน</h2>
+      <div class="w-16 h-1 bg-gold-500 mt-2 mb-6 rounded"></div>
+      <form id="contactForm" class="bg-white rounded-2xl shadow p-6 space-y-5">
+        <div>
+          <label for="name" class="block text-sm font-medium text-navy-800 mb-1">ชื่อ</label>
+          <input id="name" type="text" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-gold-500">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-navy-800 mb-1">อีเมล</label>
+          <input id="email" type="email" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-gold-500">
+        </div>
+        <div>
+          <label for="message" class="block text-sm font-medium text-navy-800 mb-1">ข้อความ</label>
+          <textarea id="message" rows="5" required class="w-full border border-slate-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-gold-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-full bg-navy-800 hover:bg-navy-700 text-white font-semibold transition">ส่งข้อความ</button>
+        <p id="formOk" class="hidden text-center text-green-600 font-medium">ขอบคุณค่ะ ส่งข้อความเรียบร้อยแล้ว 🎉</p>
+      </form>
+      <p class="text-xs text-slate-400 mt-2">* ฟอร์มนี้เป็นตัวอย่างฝั่งหน้าเว็บ ยังไม่ส่งข้อมูลจริง หากต้องการรับข้อความ ให้นำ URL ของบริการอย่าง Formspree มาใส่ใน action ของฟอร์ม</p>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-navy-900 text-slate-300 mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-3 text-sm">
+      <p>© 2026 ธิดารัตน์ ใจดี · Student Portfolio</p>
+      <div class="flex gap-5">
+        <a href="about.html" class="hover:text-gold-400">ประวัติ</a>
+        <a href="projects.html" class="hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="hover:text-gold-400">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-gold-400">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function(){
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('formOk').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

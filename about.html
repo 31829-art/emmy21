@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio ธิดารัตน์ ใจดี</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { navy: { 50:'#eef3fa',100:'#d9e4f2',600:'#2a4f80',700:'#1e3a5f',800:'#14294a',900:'#0b1c36' }, gold: { 400:'#e5b73b',500:'#d4a017' } },
+      fontFamily: { sans: ['Prompt','sans-serif'] } } } }
+    window.addEventListener('error', function(e){
+      if (e.target && e.target.tagName === 'IMG' && !e.target.dataset.fb) {
+        e.target.dataset.fb = '1';
+        e.target.src = 'https://placehold.co/800x600/1e3a5f/ffffff?text=Image';
+      }
+    }, true);
+  </script>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur shadow">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="text-white font-semibold text-lg">Thidarat<span class="text-gold-400">.</span>Portfolio</a>
+      <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="เปิดเมนู">☰</button>
+      <ul id="menu" class="hidden md:flex flex-col md:flex-row absolute md:static top-16 left-0 right-0 bg-navy-900 md:bg-transparent p-4 md:p-0 gap-4 md:gap-7 text-sm">
+        <li><a href="index.html" class="text-slate-200 hover:text-gold-400 pb-1">หน้าแรก</a></li>
+        <li><a href="about.html" aria-current="page" class="text-gold-400 font-semibold border-b-2 border-gold-400 pb-1">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="text-slate-200 hover:text-gold-400 pb-1">ผลงาน</a></li>
+        <li><a href="activities.html" class="text-slate-200 hover:text-gold-400 pb-1">กิจกรรม &amp; เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="text-slate-200 hover:text-gold-400 pb-1">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== หัวข้อหน้า ===== -->
+  <section class="bg-navy-800 text-white py-12 text-center">
+    <h1 class="text-3xl md:text-4xl font-bold">ประวัติส่วนตัว</h1>
+    <p class="text-slate-300 mt-2">เรื่องราวของฉัน การศึกษา และเป้าหมาย</p>
+  </section>
+
+  <main class="max-w-6xl mx-auto px-4 py-14 space-y-16">
+
+    <!-- ===== ข้อมูลส่วนตัว + รูป ===== -->
+    <section class="grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-xl">
+      </div>
+      <div class="md:col-span-3">
+        <h2 class="text-2xl font-bold text-navy-800 mb-4">ข้อมูลทั่วไป</h2>
+        <dl class="grid grid-cols-3 gap-y-3 text-sm md:text-base">
+          <dt class="font-semibold text-navy-700">ชื่อ-นามสกุล</dt><dd class="col-span-2">นางสาวธิดารัตน์ ใจดี (น้ำใส)</dd>
+          <dt class="font-semibold text-navy-700">วันเกิด</dt><dd class="col-span-2">12 มีนาคม 2551</dd>
+          <dt class="font-semibold text-navy-700">โรงเรียน</dt><dd class="col-span-2">โรงเรียนตัวอย่างวิทยา กรุงเทพมหานคร</dd>
+          <dt class="font-semibold text-navy-700">แผนการเรียน</dt><dd class="col-span-2">วิทย์-คณิต (ม.4–ม.6)</dd>
+          <dt class="font-semibold text-navy-700">เป้าหมาย</dt><dd class="col-span-2">คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</dd>
+        </dl>
+
+        <h2 class="text-2xl font-bold text-navy-800 mt-10 mb-4">ข้อมูลการศึกษา</h2>
+        <div class="grid sm:grid-cols-3 gap-4">
+          <div class="bg-white rounded-2xl shadow p-5 text-center">
+            <p class="text-sm text-slate-500">GPAX (ถึง ม.5)</p>
+            <p class="text-4xl font-bold text-gold-500 mt-1">3.85</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-5 text-center">
+            <p class="text-sm text-slate-500">GPA คณิตศาสตร์</p>
+            <p class="text-4xl font-bold text-navy-700 mt-1">4.00</p>
+          </div>
+          <div class="bg-white rounded-2xl shadow p-5 text-center">
+            <p class="text-sm text-slate-500">GPA วิทยาศาสตร์</p>
+            <p class="text-4xl font-bold text-navy-700 mt-1">3.92</p>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 mt-2">* ข้อมูลตัวอย่าง กรุณาแก้ไขเป็นข้อมูลจริงของคุณ</p>
+      </div>
+    </section>
+
+    <!-- ===== Statement of Purpose ===== -->
+    <section class="bg-white rounded-3xl shadow p-8 md:p-12">
+      <h2 class="text-2xl font-bold text-navy-800">Statement of Purpose</h2>
+      <div class="w-16 h-1 bg-gold-500 mt-2 mb-6 rounded"></div>
+      <div class="space-y-4 leading-relaxed">
+        <p>ฉันเริ่มสนใจการเขียนโปรแกรมตั้งแต่ ม.2 จากการลองสร้างเกมง่ายๆ ด้วย Scratch และพบว่าตัวเองมีความสุขทุกครั้งที่เห็นโค้ดที่เขียนทำงานได้จริง ความสนใจนี้ต่อยอดมาเป็นโครงงานแอปพลิเคชันแยกขยะ EcoSort ซึ่งเกิดจากปัญหาขยะในโรงเรียนของฉันเอง</p>
+        <p>ตลอดการทำโครงงาน ฉันได้เรียนรู้ทั้งการเขียน Python การเทรนโมเดลจำแนกภาพ และการทำงานเป็นทีมกับเพื่อนต่างความถนัด สิ่งเหล่านี้ทำให้ฉันมั่นใจว่าวิศวกรรมคอมพิวเตอร์คือเส้นทางที่ใช่ เพราะเป็นสาขาที่ช่วยให้ฉันสร้างเทคโนโลยีที่แก้ปัญหาให้ผู้คนได้จริง</p>
+        <p>เป้าหมายของฉันคือเรียนรู้พื้นฐานด้านวิศวกรรมอย่างลึกซึ้ง และพัฒนาเทคโนโลยีด้านสิ่งแวดล้อมและการศึกษาเพื่อสร้างประโยชน์ให้สังคมในอนาคต</p>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section>
+      <h2 class="text-2xl font-bold text-navy-800">ทักษะความสามารถ</h2>
+      <div class="w-16 h-1 bg-gold-500 mt-2 mb-8 rounded"></div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl shadow p-6 text-center hover:-translate-y-1 transition">
+          <div class="text-4xl mb-3">💻</div>
+          <h3 class="font-semibold text-navy-800">การเขียนโปรแกรม</h3>
+          <p class="text-sm mt-1">Python, JavaScript, HTML/CSS</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6 text-center hover:-translate-y-1 transition">
+          <div class="text-4xl mb-3">🧮</div>
+          <h3 class="font-semibold text-navy-800">คณิตศาสตร์ &amp; วิทยาศาสตร์</h3>
+          <p class="text-sm mt-1">แคลคูลัส ฟิสิกส์ สถิติเบื้องต้น</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6 text-center hover:-translate-y-1 transition">
+          <div class="text-4xl mb-3">🌐</div>
+          <h3 class="font-semibold text-navy-800">ภาษาอังกฤษ</h3>
+          <p class="text-sm mt-1">IELTS 6.5 (ตัวอย่าง)</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6 text-center hover:-translate-y-1 transition">
+          <div class="text-4xl mb-3">🤝</div>
+          <h3 class="font-semibold text-navy-800">ภาวะผู้นำ &amp; ทำงานเป็นทีม</h3>
+          <p class="text-sm mt-1">ประธานชมรม จัดกิจกรรมค่าย</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-navy-900 text-slate-300 mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-3 text-sm">
+      <p>© 2026 ธิดารัตน์ ใจดี · Student Portfolio</p>
+      <div class="flex gap-5">
+        <a href="about.html" class="hover:text-gold-400">ประวัติ</a>
+        <a href="projects.html" class="hover:text-gold-400">ผลงาน</a>
+        <a href="activities.html" class="hover:text-gold-400">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-gold-400">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function(){
+      document.getElementById('menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
